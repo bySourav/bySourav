@@ -1,8 +1,6 @@
  <div align="center">
 
-<img src="assets/terminal-banner.svg" width="100%" alt="Midnight blue developer banner"/>
-
-<br>
+<img src="assets/terminal-banner.svg" width="100%" alt="Midnight blue developer banner"/><br>
 
 <img src="assets/typing.svg" alt="Animated typing text" width="100%"/>
 
