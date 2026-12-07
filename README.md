@@ -53,12 +53,6 @@ I'm a Computer Science student interested in building practical software, full-s
 
 </div>
 
-## Portrait
-
-<p align="center">
-  <img src="assets/ascii-portrait-blue-optimized.png" width="400" alt="Sourav Kamble - Blue ASCII Portrait">
-</p>
-
 ---
 
 <div align="center">
