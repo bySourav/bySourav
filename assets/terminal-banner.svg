@@ -20,7 +20,5 @@
 <text x="50" y="121" font-family="monospace" font-size="17" fill="#E6EDF3">Computer Science Engineer · Full-Stack Developer · AI Builder</text>
 <text x="50" y="158" font-family="monospace" font-size="15" fill="#6CA6E8">$</text>
 <text x="69" y="158" font-family="monospace" font-size="15" fill="#8B949E"> building ideas into working software</text>
-<rect x="425" y="146" width="9" height="17" rx="1" fill="#6CA6E8">
-  <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
-</rect>
 </svg> 
+
