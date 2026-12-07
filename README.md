@@ -2,9 +2,7 @@
 
 <img src="assets/terminal-banner.svg" width="100%" alt="Midnight blue developer banner"/>
 
-# Sourav S. Kamble
-
-### Computer Science Engineer · Full-Stack Developer · AI Enthusiast
+<br>
 
 <img src="assets/typing.svg" alt="Animated typing text" width="100%"/>
 
