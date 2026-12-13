@@ -32,7 +32,11 @@ Computer Science student building local-first AI systems, computer vision applic
 A local-first desktop AI companion built with **Electron**, **React**, **TypeScript**, and **Ollama**, designed around a **Quiet Intelligence** interface and strong on-device privacy boundaries.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bySourav/SATYA-Showcase/main/assets/screenshots/home.png" alt="SATYA — Personal AI Companion Home" width="820"/>
+  <img
+    src="https://raw.githubusercontent.com/bySourav/SATYA-Showcase/main/assets/screenshots/home.png"
+    alt="SATYA — Personal AI Companion Home"
+    width="820"
+  />
 </p>
 
 - **Local AI inference** — Streaming on-device chat and reasoning powered by local Ollama models.
