@@ -5,7 +5,6 @@
 <img src="assets/typing.svg" alt="Animated typing text" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-bySourav-161B22?style=flat-square&logo=github&logoColor=E6EDF3)](https://github.com/bySourav)
-![Profile Views](https://komarev.com/ghpvc/?username=bySourav&style=flat-square&color=6CA6E8&v=2)
 </div>
 
 ---
