@@ -12,39 +12,41 @@
 
 ## About
 
-I'm a Computer Science student interested in building practical software, full-stack applications, and AI-powered tools. I enjoy learning by building projects and improving my development skills through hands-on work.
+Computer Science student building local-first AI systems, computer vision applications, and full-stack desktop and web software. Focused on clean architecture, on-device privacy, and practical end-to-end engineering.
 
-- **Frontend:** React, JavaScript
-- **Backend:** Node.js, Express
-- **Database:** MongoDB
-- **Languages:** Python, JavaScript
+- **Programming:** JavaScript, TypeScript, Python
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs
+- **Database:** MongoDB, SQLite
+- **AI & Computer Vision:** Ollama, local LLM & vision integration, MediaPipe, OpenCV
 
 ## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Local-first AI companion built with Electron, React, TypeScript, and Ollama | Electron, React, TypeScript, Ollama, SQLite |
-| **LUX Restaurant Platform** | Restaurant platform with menu and booking functionality | React, Node.js, Express, MongoDB |
-| **E-Commerce Sales Analytics** | Project focused on analyzing sales data and extracting insights | Data analytics |
+| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Flagship local-first AI desktop companion with contextual memory and on-device vision | Electron, React, TypeScript, Ollama, SQLite |
+| **[DEWGLASS](https://github.com/bySourav/DEWGLASS)** | Interactive webcam liquid-mirror experience with real-time hand and face tracking | JavaScript, MediaPipe, HTML, CSS |
+| **LUX Restaurant Platform** | Full-stack restaurant platform with menu exploration and table booking | React, Tailwind CSS, Node.js, Express, MongoDB |
+| **E-Commerce Sales Analytics** | Data analysis project focused on sales trends and actionable insights | Python, Data Analytics |
 
 ### Spotlight: [SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)
 
-A local-first AI companion built with **Electron**, **React**, **TypeScript**, and **Ollama**, designed around a **Quiet Intelligence** interface and strict on-device privacy boundaries.
+A local-first desktop AI companion built with **Electron**, **React**, **TypeScript**, and **Ollama**, designed around a **Quiet Intelligence** interface and strong on-device privacy boundaries.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bySourav/SATYA-Showcase/main/assets/screenshots/home.png" alt="SATYA — Personal AI Companion Home" width="820"/>
 </p>
 
-- **Local AI inference** — Streaming on-device chat (`qwen2.5:3b`) via loopback Ollama (`127.0.0.1:11434`).
-- **Contextual memory & continuity** — Explicit memory approval (`memories.json`), local-only cross-session summaries (`episodic_memories.json`), and cold-start fresh conversations.
-- **Privacy-first architecture** — Sandboxed Electron IPC (`contextIsolation: true`, `nodeIntegration: false`) and default-deny data isolation.
-- **Local image understanding & document attachments** — Adaptive `moondream:1.8b` visual analysis, Windows WinRT OCR, and ephemeral document extraction (`PDF`, `DOCX`, `TXT`, `MD`).
-- **Voice & companion intelligence** — Windows speech recognition/TTS bridges, source-grounded `[E#]` web research, and Projects, Goals, Tasks, and Health tracking.
-- **Hybrid architecture with controlled cloud boundaries** — Opt-in Cloud routing gated by `prepareCloudOutboundPayload()` and explicit per-memory `cloudAuthorized` flags.
+- **Local AI inference** — Streaming on-device chat and reasoning powered by local Ollama models.
+- **Contextual memory & continuity** — Explicit user-approved memory persistence, local-only cross-session continuity, and clean fresh-session startup.
+- **Privacy-first architecture** — Sandboxed Electron process isolation and on-device user data storage by default.
+- **Local image & document understanding** — Adaptive local vision analysis, local OCR, and ephemeral document extraction directly in conversation.
+- **Voice & companion workflows** — Integrated speech input/output, source-grounded web research, and Projects, Goals, Tasks, and Health tracking.
+- **Controlled hybrid cloud boundary** — Optional cloud routing protected by a default-deny outbound filter and explicit per-memory authorization.
 
-**Tech Stack:** Electron · React · TypeScript · Vite · Three.js · Ollama (`qwen2.5:3b`, `moondream:1.8b`) · SQLite (`better-sqlite3`)
+**Tech Stack:** Electron · React · TypeScript · Vite · Three.js · Ollama · SQLite
 
-**Status:** Core desktop companion, local vision/attachments, memory vaults, and regression suites are implemented locally; installer packaging and external Cloud provider configuration are planned.
+**Status:** Core desktop companion, local vision and attachments, memory management, and automated regression suites are implemented locally; installer packaging and external cloud provider wiring are planned.
 
 - Showcase Repository: [github.com/bySourav/SATYA-Showcase](https://github.com/bySourav/SATYA-Showcase)
 - Architecture: [docs/architecture.md](https://github.com/bySourav/SATYA-Showcase/blob/main/docs/architecture.md)
