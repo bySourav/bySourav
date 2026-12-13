@@ -24,7 +24,7 @@ Computer Science student building local-first AI systems, computer vision applic
 | Project | Description | Technologies |
 |---|---|---|
 | **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Flagship local-first AI desktop companion with contextual memory and on-device vision | Electron, React, TypeScript, Vite, Three.js, Ollama, SQLite |
-| **[DEWGLASS](https://github.com/bySourav/DEWGLASS)** | Interactive webcam liquid-mirror experience with real-time hand and face tracking | JavaScript, MediaPipe, HTML, CSS |
+| **[DEWGLASS](https://bysourav.github.io/DEWGLASS/)** | Interactive webcam liquid-mirror experience with real-time hand and face tracking | JavaScript, MediaPipe, HTML, CSS |
 | **[LUX Restaurant Platform](https://luxrestaurant.vercel.app/)** *(Live)* | Full-stack restaurant platform with menu exploration and table booking | React, Tailwind CSS, Node.js, Express, MongoDB |
 
 ### Spotlight: [SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)
