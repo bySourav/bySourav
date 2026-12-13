@@ -7,7 +7,7 @@
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.20;0.25;1" dur="8s" begin="0s" repeatCount="indefinite" />
   </text>
 
-  <text x="350" y="36" text-anchor="middle" font-family="monospace" font-size="20" fill="#E6EDF3" opacity="0">
+  <text x="350" y="36" text-anchor="middle" font-family="monospace" font-size="20" fill="#6CA6E8" opacity="0">
     Build
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.20;0.25;1" dur="8s" begin="2s" repeatCount="indefinite" />
   </text>
