@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="assets/terminal-banner.svg" width="100%" alt="Midnight blue developer banner"/><br>
 
@@ -23,9 +23,9 @@ Computer Science student building local-first AI systems, computer vision applic
 
 | Project | Description | Technologies |
 |---|---|---|
-| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Flagship local-first AI desktop companion with contextual memory and on-device vision | Electron, React, TypeScript, Ollama, SQLite |
+| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Flagship local-first AI desktop companion with contextual memory and on-device vision | Electron, React, TypeScript, Vite, Three.js, Ollama, SQLite |
 | **[DEWGLASS](https://github.com/bySourav/DEWGLASS)** | Interactive webcam liquid-mirror experience with real-time hand and face tracking | JavaScript, MediaPipe, HTML, CSS |
-| **[LUX Restaurant Platform](https://luxrestaurant.vercel.app/)** | Full-stack restaurant platform with menu exploration and table booking | React, Tailwind CSS, Node.js, Express, MongoDB |
+| **[LUX Restaurant Platform](https://luxrestaurant.vercel.app/)** *(Live)* | Full-stack restaurant platform with menu exploration and table booking | React, Tailwind CSS, Node.js, Express, MongoDB |
 
 ### Spotlight: [SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)
 
@@ -46,8 +46,6 @@ A local-first desktop AI companion built with **Electron**, **React**, **TypeScr
 - **Voice & companion workflows** — Integrated speech input/output, source-grounded web research, and Projects, Goals, Tasks, and Health tracking.
 - **Controlled hybrid cloud boundary** — Optional cloud routing protected by a default-deny outbound filter and explicit per-memory authorization.
 
-**Tech Stack:** Electron · React · TypeScript · Vite · Three.js · Ollama · SQLite
-
 **Status:** Core desktop companion, local vision and attachments, memory management, and automated regression suites are implemented locally; installer packaging and external cloud provider wiring are planned.
 
 - Showcase Repository: [github.com/bySourav/SATYA-Showcase](https://github.com/bySourav/SATYA-Showcase)
@@ -57,12 +55,20 @@ A local-first desktop AI companion built with **Electron**, **React**, **TypeScr
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=E6EDF3)
+![Electron](https://img.shields.io/badge/Electron-161B22?style=for-the-badge&logo=electron&logoColor=47848F)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)
+<br/>
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=83CD29)
 ![Express](https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=E6EDF3)
+![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=003B57)
 ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![Ollama](https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=E6EDF3)
+![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 
 </div>
