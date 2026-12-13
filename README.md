@@ -23,16 +23,16 @@ I'm a Computer Science student interested in building practical software, full-s
 
 | Project | Description | Technologies |
 |---|---|---|
-| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA)** | Local-first AI companion built with Electron, React, TypeScript, and Ollama | Electron, React, TypeScript, Ollama, SQLite |
+| **[SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)** | Local-first AI companion built with Electron, React, TypeScript, and Ollama | Electron, React, TypeScript, Ollama, SQLite |
 | **LUX Restaurant Platform** | Restaurant platform with menu and booking functionality | React, Node.js, Express, MongoDB |
 | **E-Commerce Sales Analytics** | Project focused on analyzing sales data and extracting insights | Data analytics |
 
-### Spotlight: [SATYA — Personal AI Companion](https://github.com/bySourav/SATYA)
+### Spotlight: [SATYA — Personal AI Companion](https://github.com/bySourav/SATYA-Showcase)
 
 A local-first AI companion built with **Electron**, **React**, **TypeScript**, and **Ollama**, designed around a **Quiet Intelligence** interface and strict on-device privacy boundaries.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bySourav/SATYA/master/docs/assets/screenshots/home.png" alt="SATYA — Personal AI Companion Home" width="820"/>
+  <img src="https://raw.githubusercontent.com/bySourav/SATYA-Showcase/main/assets/screenshots/home.png" alt="SATYA — Personal AI Companion Home" width="820"/>
 </p>
 
 - **Local AI inference** — Streaming on-device chat (`qwen2.5:3b`) via loopback Ollama (`127.0.0.1:11434`).
@@ -46,8 +46,8 @@ A local-first AI companion built with **Electron**, **React**, **TypeScript**, a
 
 **Status:** Core desktop companion, local vision/attachments, memory vaults, and regression suites are implemented locally; installer packaging and external Cloud provider configuration are planned.
 
-- Repository: [github.com/bySourav/SATYA](https://github.com/bySourav/SATYA)
-- Architecture: [docs/architecture.md](https://github.com/bySourav/SATYA/blob/master/docs/architecture.md)
+- Showcase Repository: [github.com/bySourav/SATYA-Showcase](https://github.com/bySourav/SATYA-Showcase)
+- Architecture: [docs/architecture.md](https://github.com/bySourav/SATYA-Showcase/blob/main/docs/architecture.md)
 
 ## Tech Stack
 
